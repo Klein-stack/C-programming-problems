@@ -6,10 +6,13 @@
 #include <stdio.h>
 #include <math.h>
 
+double deg_to_rad(int x);
+double cosine_table(double rad);
 
 int main(void){
     int x = 30;
     double y = deg_to_rad(x);
+    printf("Angle(deg) | cosine \n");
     for(int i = 1; i <=12; i++){
          cosine_table(y*i);
         
@@ -28,5 +31,5 @@ double deg_to_rad(int x){
 double cosine_table(double rad){
    
     double z = cos(rad);
-    printf("%.2lf", z);
+    printf("%.2lf | %.2lf\n",rad, z);
 }
